@@ -1,5 +1,5 @@
-<!-- ![profile](https://someimgs.s3.af-south-1.amazonaws.com/18143.jpg) -->
-<p align="center"><img src="https://someimgs.s3.af-south-1.amazonaws.com/18143.jpg" width="95%" ></p>
+<!-- ![profile](https://raw.githubusercontent.com/imcodes/imcodes/main/assets/profile-banner.jpg) -->
+<p align="center"><img src="https://raw.githubusercontent.com/imcodes/imcodes/main/assets/profile-banner.jpg" width="95%" ></p>
 
 <!--
 **imcodes/imcodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
